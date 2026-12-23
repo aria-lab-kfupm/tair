@@ -1,0 +1,701 @@
+{
+  "meta": {},
+  "inputs": {
+    "wing_geometry": {
+      "name": "Demo twin",
+      "n_af": 60,
+      "n_phi": 48,
+      "view_n_af": 14,
+      "view_n_phi": 12,
+      "stl_scale": 1000.0,
+      "components": [
+        {
+          "name": "Fuselage",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "rx": 0.0,
+          "ry": 0.0,
+          "rz": 0.0,
+          "symmetric": false,
+          "visible": true,
+          "stations": [
+            {
+              "x": 0.0,
+              "kind": "circle",
+              "yc": 0.0,
+              "zc": 0.0,
+              "r": 0.04,
+              "ys": [],
+              "zs": []
+            },
+            {
+              "x": 0.5,
+              "kind": "circle",
+              "yc": 0.0,
+              "zc": 0.0,
+              "r": 0.3,
+              "ys": [],
+              "zs": []
+            },
+            {
+              "x": 1.5,
+              "kind": "circle",
+              "yc": 0.0,
+              "zc": 0.0,
+              "r": 0.48,
+              "ys": [],
+              "zs": []
+            },
+            {
+              "x": 3.0,
+              "kind": "points",
+              "yc": 0.0,
+              "zc": 0.0,
+              "r": 0.5,
+              "ys": [
+                0,
+                0.45,
+                0.5,
+                0.42,
+                0,
+                -0.42,
+                -0.5,
+                -0.45
+              ],
+              "zs": [
+                0.5,
+                0.4,
+                0,
+                -0.4,
+                -0.5,
+                -0.4,
+                0,
+                0.4
+              ]
+            },
+            {
+              "x": 4.5,
+              "kind": "circle",
+              "yc": 0.0,
+              "zc": 0.02,
+              "r": 0.42,
+              "ys": [],
+              "zs": []
+            },
+            {
+              "x": 6.2,
+              "kind": "circle",
+              "yc": 0.0,
+              "zc": 0.18,
+              "r": 0.16,
+              "ys": [],
+              "zs": []
+            },
+            {
+              "x": 6.9,
+              "kind": "circle",
+              "yc": 0.0,
+              "zc": 0.25,
+              "r": 0.04,
+              "ys": [],
+              "zs": []
+            }
+          ],
+          "type": "Fuselage"
+        },
+        {
+          "name": "Main wing",
+          "x": 2.2,
+          "y": 0.0,
+          "z": -0.15,
+          "rx": 0.0,
+          "ry": 0.0,
+          "rz": 0.0,
+          "symmetric": true,
+          "visible": true,
+          "twist_ref": 25.0,
+          "sections": [
+            {
+              "station_y_m": 0.0,
+              "chord": 2.0242956373020964,
+              "sweep": 0.0,
+              "sweep_loc": 25.0,
+              "dihedral": 0.0,
+              "twist": 0.0,
+              "airfoil": "naca2412"
+            },
+            {
+              "station_y_m": 3.681116937386837,
+              "chord": 1.1907621395894685,
+              "sweep": 4,
+              "sweep_loc": 25.0,
+              "dihedral": 2,
+              "twist": -1,
+              "airfoil": "naca2412"
+            },
+            {
+              "station_y_m": 5.51831106718121,
+              "chord": 0.6549191767742079,
+              "sweep": 12,
+              "sweep_loc": 25.0,
+              "dihedral": 4,
+              "twist": -2,
+              "airfoil": "naca0012"
+            }
+          ],
+          "type": "Wing"
+        },
+        {
+          "name": "H-tail",
+          "x": 5.0,
+          "y": 0.0,
+          "z": 0.25,
+          "rx": 0.0,
+          "ry": 0.0,
+          "rz": 0.0,
+          "symmetric": true,
+          "visible": true,
+          "twist_ref": 25.0,
+          "sections": [
+            {
+              "station_y_m": 0.0,
+              "chord": 0.8,
+              "sweep": 0.0,
+              "sweep_loc": 25.0,
+              "dihedral": 0.0,
+              "twist": 0.0,
+              "airfoil": "naca0012"
+            },
+            {
+              "station_y_m": 1.3,
+              "chord": 0.45,
+              "sweep": 15,
+              "sweep_loc": 25.0,
+              "dihedral": 0.0,
+              "twist": 0.0,
+              "airfoil": "naca0012"
+            }
+          ],
+          "type": "Wing"
+        },
+        {
+          "name": "V-tail",
+          "x": 4.8,
+          "y": 0.0,
+          "z": 0.35,
+          "rx": 90,
+          "ry": 0.0,
+          "rz": 0.0,
+          "symmetric": false,
+          "visible": true,
+          "twist_ref": 25.0,
+          "sections": [
+            {
+              "station_y_m": 0.0,
+              "chord": 1.0,
+              "sweep": 0.0,
+              "sweep_loc": 25.0,
+              "dihedral": 0.0,
+              "twist": 0.0,
+              "airfoil": "naca0012"
+            },
+            {
+              "station_y_m": 1.1,
+              "chord": 0.55,
+              "sweep": 30,
+              "sweep_loc": 25.0,
+              "dihedral": 0.0,
+              "twist": 0.0,
+              "airfoil": "naca0012"
+            }
+          ],
+          "type": "Wing"
+        }
+      ],
+      "reference": {
+        "reference_area_m2": 15.225878517087308,
+        "reference_span_m": 11.03662213436242,
+        "reference_mac_m": 1.48881560675622,
+        "source": "Aircraft Studio CAD model: projected span, planform area and mean aerodynamic chord of the largest horizontal wing (exact panel integration), metres"
+      }
+    },
+    "sizing_targets": {
+      "area_m2": 15.225878517087308,
+      "reference_geometry": {
+        "area_m2": 15.225878517087308
+      }
+    },
+    "additional_spars": [],
+    "planform": {
+      "span_mm": 5518.31106718121,
+      "root_chord_mm": 2024.2956373020963,
+      "tip_chord_mm": 654.9191767742078,
+      "sweep_deg": 30.0,
+      "twist_deg_tip": -2.0,
+      "dihedral_deg": 10.0,
+      "num_ribs": 5
+    },
+    "airfoils": {
+      "root_airfoil": "2412",
+      "tip_airfoil": "0012"
+    },
+    "flaps": {
+      "enable_flaps": true,
+      "flap_start_y": 3310.986640308726,
+      "flap_end_y": 5242.395513822149,
+      "flap_hinge_x_percent": 75.0,
+      "flap_clearance_gap": 1.5
+    },
+    "spars": {
+      "main_spar_type": "round_hole",
+      "main_spar_x_percent": 25.0,
+      "main_spar_dim1": 10.0,
+      "main_spar_dim2": 0.0,
+      "enable_sec_spar": true,
+      "sec_spar_type": "square_notch",
+      "sec_spar_x_percent": 65.0,
+      "sec_spar_dim1": 6.0,
+      "sec_spar_dim2": 6.0
+    },
+    "edges": {
+      "le_type": "none",
+      "le_size": 4.0,
+      "le_d_box_percent": 30.0,
+      "le_d_box_thickness": 1.5,
+      "te_type": "none",
+      "te_length": 15.0,
+      "te_thickness": 2.0
+    },
+    "holes": {
+      "enable_lightening_holes": true,
+      "hole_shape": "hexagon",
+      "hole_inc_circle_radius": 12.0,
+      "hole_min_wall_margin": 6.0,
+      "hole_start_x_percent": 35.0,
+      "hole_end_x_percent": 70.0,
+      "hole_max_count": 3
+    },
+    "extras": {
+      "enable_servo_channel": true,
+      "servo_channel_x_percent": 45.0,
+      "servo_channel_diameter": 10.0,
+      "enable_building_tabs": false,
+      "building_board_z_offset": -50.0,
+      "tab_width": 10.0
+    },
+    "manufacturing": {
+      "rib_thickness": 3.0,
+      "laser_kerf_offset": 0.08,
+      "text_height": 3.5,
+      "sheet_width": 3000,
+      "sheet_height": 2000,
+      "part_margin": 5.0,
+      "n_common_points": 100
+    },
+    "bands": [
+      [
+        3310.986640308726,
+        5242.395513822149,
+        0.75
+      ],
+      [
+        1103.6622134362422,
+        3035.0710869496656,
+        0.7
+      ]
+    ]
+  },
+  "outputs": {
+    "summary": {
+      "num_ribs": 5,
+      "total_raw_area_mm2": 866329.2333714354,
+      "total_cut_area_mm2": 789098.186193242,
+      "mean_area_reduction_percent": 9.76496659601111,
+      "total_holes": 15,
+      "ribs_with_flap_cut": 3
+    },
+    "rib_table": [
+      {
+        "rib": 1,
+        "y_mm": 0.0,
+        "chord_mm": 2024.2956373020963,
+        "twist_deg": 0.0,
+        "leading_edge_mm": 0.0,
+        "dihedral_offset_mm": 0.0,
+        "area_raw_mm2": 337029.9016573393,
+        "area_cut_mm2": 335341.6451058304,
+        "area_reduction_percent": 0.5009218894842626,
+        "hole_count": 3,
+        "has_flap_cut": false
+      },
+      {
+        "rib": 2,
+        "y_mm": 1379.5777667953025,
+        "chord_mm": 1711.9110266301582,
+        "twist_deg": -0.3747715137174212,
+        "leading_edge_mm": 174.56562772812774,
+        "dihedral_offset_mm": 48.17591719019887,
+        "area_raw_mm2": 241036.56742066162,
+        "area_cut_mm2": 203951.78152786364,
+        "area_reduction_percent": 15.385543483979713,
+        "hole_count": 3,
+        "has_flap_cut": true
+      },
+      {
+        "rib": 3,
+        "y_mm": 2759.155533590605,
+        "chord_mm": 1399.5264159582198,
+        "twist_deg": -0.7495430274348424,
+        "leading_edge_mm": 349.1312554562555,
+        "dihedral_offset_mm": 96.35183438039773,
+        "area_raw_mm2": 161095.25762476557,
+        "area_cut_mm2": 135721.80335401825,
+        "area_reduction_percent": 15.750590454902746,
+        "hole_count": 3,
+        "has_flap_cut": true
+      },
+      {
+        "rib": 4,
+        "y_mm": 4138.733300385908,
+        "chord_mm": 1057.292026766056,
+        "twist_deg": -1.2490843812190326,
+        "leading_edge_mm": 596.4290351397535,
+        "dihedral_offset_mm": 160.5470894003633,
+        "area_raw_mm2": 91921.14575651496,
+        "area_cut_mm2": 80524.85184488466,
+        "area_reduction_percent": 12.397902373646797,
+        "hole_count": 3,
+        "has_flap_cut": true
+      },
+      {
+        "rib": 5,
+        "y_mm": 5518.31106718121,
+        "chord_mm": 654.9191767742078,
+        "twist_deg": -2.0,
+        "leading_edge_mm": 990.2605543041327,
+        "dihedral_offset_mm": 257.01656446050646,
+        "area_raw_mm2": 35246.360912153956,
+        "area_cut_mm2": 33558.104360645026,
+        "area_reduction_percent": 4.789874778042035,
+        "hole_count": 3,
+        "has_flap_cut": false
+      }
+    ],
+    "alerts": [
+      "All supplied wing stations were used in the rib interpolation. Fabrication cutouts and stock are separate local inputs. The complete wing document stays unchanged for CAD.",
+      "Sizing target 15.2259 m²; supplied geometry 15.2259 m². No automatic rescaling."
+    ],
+    "wing_geometry": {
+      "name": "Demo twin",
+      "n_af": 60,
+      "n_phi": 48,
+      "view_n_af": 14,
+      "view_n_phi": 12,
+      "stl_scale": 1000.0,
+      "components": [
+        {
+          "name": "Fuselage",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "rx": 0.0,
+          "ry": 0.0,
+          "rz": 0.0,
+          "symmetric": false,
+          "visible": true,
+          "stations": [
+            {
+              "x": 0.0,
+              "kind": "circle",
+              "yc": 0.0,
+              "zc": 0.0,
+              "r": 0.04,
+              "ys": [],
+              "zs": []
+            },
+            {
+              "x": 0.5,
+              "kind": "circle",
+              "yc": 0.0,
+              "zc": 0.0,
+              "r": 0.3,
+              "ys": [],
+              "zs": []
+            },
+            {
+              "x": 1.5,
+              "kind": "circle",
+              "yc": 0.0,
+              "zc": 0.0,
+              "r": 0.48,
+              "ys": [],
+              "zs": []
+            },
+            {
+              "x": 3.0,
+              "kind": "points",
+              "yc": 0.0,
+              "zc": 0.0,
+              "r": 0.5,
+              "ys": [
+                0,
+                0.45,
+                0.5,
+                0.42,
+                0,
+                -0.42,
+                -0.5,
+                -0.45
+              ],
+              "zs": [
+                0.5,
+                0.4,
+                0,
+                -0.4,
+                -0.5,
+                -0.4,
+                0,
+                0.4
+              ]
+            },
+            {
+              "x": 4.5,
+              "kind": "circle",
+              "yc": 0.0,
+              "zc": 0.02,
+              "r": 0.42,
+              "ys": [],
+              "zs": []
+            },
+            {
+              "x": 6.2,
+              "kind": "circle",
+              "yc": 0.0,
+              "zc": 0.18,
+              "r": 0.16,
+              "ys": [],
+              "zs": []
+            },
+            {
+              "x": 6.9,
+              "kind": "circle",
+              "yc": 0.0,
+              "zc": 0.25,
+              "r": 0.04,
+              "ys": [],
+              "zs": []
+            }
+          ],
+          "type": "Fuselage"
+        },
+        {
+          "name": "Main wing",
+          "x": 2.2,
+          "y": 0.0,
+          "z": -0.15,
+          "rx": 0.0,
+          "ry": 0.0,
+          "rz": 0.0,
+          "symmetric": true,
+          "visible": true,
+          "twist_ref": 25.0,
+          "sections": [
+            {
+              "station_y_m": 0.0,
+              "chord": 2.0242956373020964,
+              "sweep": 0.0,
+              "sweep_loc": 25.0,
+              "dihedral": 0.0,
+              "twist": 0.0,
+              "airfoil": "naca2412"
+            },
+            {
+              "station_y_m": 3.681116937386837,
+              "chord": 1.1907621395894685,
+              "sweep": 4,
+              "sweep_loc": 25.0,
+              "dihedral": 2,
+              "twist": -1,
+              "airfoil": "naca2412"
+            },
+            {
+              "station_y_m": 5.51831106718121,
+              "chord": 0.6549191767742079,
+              "sweep": 12,
+              "sweep_loc": 25.0,
+              "dihedral": 4,
+              "twist": -2,
+              "airfoil": "naca0012"
+            }
+          ],
+          "type": "Wing"
+        },
+        {
+          "name": "H-tail",
+          "x": 5.0,
+          "y": 0.0,
+          "z": 0.25,
+          "rx": 0.0,
+          "ry": 0.0,
+          "rz": 0.0,
+          "symmetric": true,
+          "visible": true,
+          "twist_ref": 25.0,
+          "sections": [
+            {
+              "station_y_m": 0.0,
+              "chord": 0.8,
+              "sweep": 0.0,
+              "sweep_loc": 25.0,
+              "dihedral": 0.0,
+              "twist": 0.0,
+              "airfoil": "naca0012"
+            },
+            {
+              "station_y_m": 1.3,
+              "chord": 0.45,
+              "sweep": 15,
+              "sweep_loc": 25.0,
+              "dihedral": 0.0,
+              "twist": 0.0,
+              "airfoil": "naca0012"
+            }
+          ],
+          "type": "Wing"
+        },
+        {
+          "name": "V-tail",
+          "x": 4.8,
+          "y": 0.0,
+          "z": 0.35,
+          "rx": 90,
+          "ry": 0.0,
+          "rz": 0.0,
+          "symmetric": false,
+          "visible": true,
+          "twist_ref": 25.0,
+          "sections": [
+            {
+              "station_y_m": 0.0,
+              "chord": 1.0,
+              "sweep": 0.0,
+              "sweep_loc": 25.0,
+              "dihedral": 0.0,
+              "twist": 0.0,
+              "airfoil": "naca0012"
+            },
+            {
+              "station_y_m": 1.1,
+              "chord": 0.55,
+              "sweep": 30,
+              "sweep_loc": 25.0,
+              "dihedral": 0.0,
+              "twist": 0.0,
+              "airfoil": "naca0012"
+            }
+          ],
+          "type": "Wing"
+        }
+      ],
+      "reference": {
+        "reference_area_m2": 15.225878517087308,
+        "reference_span_m": 11.03662213436242,
+        "reference_mac_m": 1.48881560675622,
+        "source": "Aircraft Studio CAD model: projected span, planform area and mean aerodynamic chord of the largest horizontal wing (exact panel integration), metres"
+      }
+    },
+    "sizing_targets": {
+      "area_m2": 15.225878517087308,
+      "reference_geometry": {
+        "area_m2": 15.225878517087308
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "@project/results/wing_builder/wing_assembly.ndjson",
+      "caption": "Wing assembly replay (geometry only)"
+    },
+    {
+      "path": "@project/results/wing_builder/plots/all_ribs_nested_layout.png",
+      "caption": "Plot all_ribs_nested_layout"
+    },
+    {
+      "path": "@project/results/wing_builder/plots/sample_rib_detail.png",
+      "caption": "Plot sample_rib_detail"
+    },
+    {
+      "path": "@project/results/wing_builder/plots/wing_planform_layout.png",
+      "caption": "Plot wing_planform_layout"
+    },
+    {
+      "path": "@project/results/wing_builder/plots/wing_sideview_connected_structure.png",
+      "caption": "Plot wing_sideview_connected_structure"
+    },
+    {
+      "path": "@project/results/wing_builder/plots/wing_sideview_overlapped_ribs.png",
+      "caption": "Plot wing_sideview_overlapped_ribs"
+    },
+    {
+      "path": "@project/results/wing_builder/dxf_output/All_Ribs_Nested.dxf",
+      "caption": "DXF All_Ribs_Nested"
+    },
+    {
+      "path": "@project/results/wing_builder/dxf_output/Rib_01.dxf",
+      "caption": "DXF Rib_01"
+    },
+    {
+      "path": "@project/results/wing_builder/dxf_output/Rib_02.dxf",
+      "caption": "DXF Rib_02"
+    },
+    {
+      "path": "@project/results/wing_builder/dxf_output/Rib_03.dxf",
+      "caption": "DXF Rib_03"
+    },
+    {
+      "path": "@project/results/wing_builder/dxf_output/Rib_04.dxf",
+      "caption": "DXF Rib_04"
+    },
+    {
+      "path": "@project/results/wing_builder/dxf_output/Rib_05.dxf",
+      "caption": "DXF Rib_05"
+    },
+    {
+      "path": "@project/results/wing_builder/dxf_output/rib_summary_metrics.csv",
+      "caption": "DXF rib_summary_metrics"
+    },
+    {
+      "path": "@project/results/wing_builder/stl_output/All_Ribs_Nested.stl",
+      "caption": "STL All_Ribs_Nested"
+    },
+    {
+      "path": "@project/results/wing_builder/stl_output/Rib_01.stl",
+      "caption": "STL Rib_01"
+    },
+    {
+      "path": "@project/results/wing_builder/stl_output/Rib_02.stl",
+      "caption": "STL Rib_02"
+    },
+    {
+      "path": "@project/results/wing_builder/stl_output/Rib_03.stl",
+      "caption": "STL Rib_03"
+    },
+    {
+      "path": "@project/results/wing_builder/stl_output/Rib_04.stl",
+      "caption": "STL Rib_04"
+    },
+    {
+      "path": "@project/results/wing_builder/stl_output/Rib_05.stl",
+      "caption": "STL Rib_05"
+    }
+  ],
+  "warnings": [
+    "All supplied wing stations were used in the rib interpolation. Fabrication cutouts and stock are separate local inputs. The complete wing document stays unchanged for CAD.",
+    "Sizing target 15.2259 m²; supplied geometry 15.2259 m². No automatic rescaling."
+  ],
+  "errors": [],
+  "status": "completed",
+  "timing": {},
+  "provenance": {}
+}

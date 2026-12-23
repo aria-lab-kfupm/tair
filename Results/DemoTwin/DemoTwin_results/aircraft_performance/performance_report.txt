@@ -1,0 +1,11 @@
+AIRCRAFT PERFORMANCE ANALYSIS - SUMMARY REPORT
+======================================================================
+
+AIRCRAFT: Demo twin  (engine type: propeller)
+----------------------------------------------------------------------
+Takeoff : Vs=23.6 m/s | VR=24.8 | VLOF=26.0 | V2=28.3 m/s | Ground roll=81.2 m | Obstacle(35ft) dist=88.9 m
+Climb   : Vx=26.0 m/s | Vy=26.8 m/s | ROCmax=7.12 m/s | Gradient=27.4% | Time to cruise alt=0.0 min | Service ceiling=10664 m | Absolute ceiling=11664 m
+Cruise  : Alt=0 m | V=55.0 m/s | LDmax=27.11 | Range=3438 km | Endurance=17.36 hr | SAR=20.790 km per kg fuel
+Turn    : rate=5.90 deg/s | radius=534 m | n=1.15 (bank 30 deg) | Corner speed=50.7 m/s
+Pull-up : radius=1542 m at n=1.2 | Ps(cruise)=5.38 m/s
+Landing : Vref=26.9 m/s | VTD=23.8 m/s | Airborne dist=203.6 m | Ground roll=93.3 m | Glide angle(unpwr)=2.1 deg

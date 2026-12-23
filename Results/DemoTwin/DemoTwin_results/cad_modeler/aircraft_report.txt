@@ -1,0 +1,79 @@
+AIRCRAFT REPORT: Demo twin
+Components: 4   (x aft, y right, z up; metres, degrees)
+
+== Fuselage: Fuselage ==
+  origin (0, 0, 0) m   rotation (0, 0, 0) deg   mirrored: False
+  Length (m): 6.9
+  Max cross-section area (m2): 0.8332
+  Fineness ratio L/D_eq: 6.699
+  Wetted area (m2): 16
+  Volume (m3): 3.242
+  Bounding box dx, dy, dz (m): 6.9, 0.997, 1
+  x  kind  yc  zc  r  (points: y | z)
+  0  circle  0  0  0.04
+  0.5  circle  0  0  0.3
+  1.5  circle  0  0  0.48
+  3  points  0  0  0.5  [0, 0.45, 0.5, 0.42, 0, -0.42, -0.5, -0.45] | [0.5, 0.4, 0, -0.4, -0.5, -0.4, 0, 0.4]
+  4.5  circle  0  0.02  0.42
+  6.2  circle  0  0.18  0.16
+  6.9  circle  0  0.25  0.04
+
+== Wing: Main wing ==
+  origin (2.2, 0, -0.15) m   rotation (0, 0, 0) deg   mirrored: True
+  Span (m): 11.04
+  Planform area (m2): 15.23
+  Aspect ratio: 8
+  Taper ratio: 0.3235
+  MAC (m): 1.489
+  MAC y (m): 2.312
+  MAC leading edge x (m): 2.522
+  MAC quarter-chord x (m): 2.894
+  LE sweep (deg): 10.17
+  Quarter-chord sweep (deg): 6.697
+  Wetted area (m2): 31.22
+  Volume (m3): 1.874
+  Bounding box dx, dy, dz (m): 2.024, 11.04, 0.3848
+  #  station_y_m  chord  sweep  sweep@%c  dihedral  twist  airfoil
+  0  0  2.0243  0  25  0  0  naca2412
+  1  3.68112  1.19076  4  25  2  -1  naca2412
+  2  5.51831  0.654919  12  25  4  -2  naca0012
+
+== Wing: H-tail ==
+  origin (5, 0, 0.25) m   rotation (0, 0, 0) deg   mirrored: True
+  Span (m): 2.6
+  Planform area (m2): 1.625
+  Aspect ratio: 4.16
+  Taper ratio: 0.5625
+  MAC (m): 0.6413
+  MAC y (m): 0.5893
+  MAC leading edge x (m): 5.198
+  MAC quarter-chord x (m): 5.358
+  LE sweep (deg): 18.53
+  Quarter-chord sweep (deg): 15
+  Wetted area (m2): 3.356
+  Volume (m3): 0.08615
+  Bounding box dx, dy, dz (m): 0.8858, 2.6, 0.09648
+  #  station_y_m  chord  sweep  sweep@%c  dihedral  twist  airfoil
+  0  0  0.8  0  25  0  0  naca0012
+  1  1.3  0.45  15  25  0  0  naca0012
+
+== Wing: V-tail ==
+  origin (4.8, 0, 0.35) m   rotation (90, 0, 0) deg   mirrored: False
+  Span (m): 1.1
+  Planform area (m2): 0.8525
+  Aspect ratio: 1.419
+  Taper ratio: 0.55
+  MAC (m): 0.7968
+  MAC y (m): 0.4968
+  MAC leading edge x (m): 5.138
+  MAC quarter-chord x (m): 5.337
+  LE sweep (deg): 34.2
+  Quarter-chord sweep (deg): 30
+  Wetted area (m2): 1.859
+  Volume (m3): 0.05615
+  Bounding box dx, dy, dz (m): 1.298, 0.1206, 1.1
+  #  station_y_m  chord  sweep  sweep@%c  dihedral  twist  airfoil
+  0  0  1  0  25  0  0  naca0012
+  1  1.1  0.55  30  25  0  0  naca0012
+
+Total wetted area (sum of components, overlaps not removed): 52.44 m2

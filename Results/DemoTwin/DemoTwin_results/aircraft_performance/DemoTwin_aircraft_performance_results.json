@@ -1,0 +1,242 @@
+{
+  "meta": {},
+  "inputs": {
+    "settings": {
+      "stall_fraction": 0.85,
+      "n_speed_points": 140,
+      "n_ceiling_points": 60,
+      "n_hodograph_points": 40,
+      "n_sweep_points": 15,
+      "phi_chart_deg": [
+        30.0,
+        45.0,
+        60.0
+      ],
+      "h_sweep_max_m": 3000.0,
+      "w_sweep_min_frac": 0.8,
+      "cl_polar_min_jet": -0.4,
+      "cl_polar_min_other": -0.3
+    },
+    "cases": [
+      {
+        "ac_name": "Demo twin",
+        "engine_type": "propeller",
+        "W_TO": 8825.984999999999,
+        "OEW": 5985.615372278089,
+        "PLmax": 1470.9975,
+        "FUELmax": 1072.5478358107828,
+        "S": 15.225878517087308,
+        "CD0": 0.01398747638114912,
+        "K_induced": 0.024324595170607404,
+        "CLmax_clean": 1.4,
+        "CLmax_TO": 1.7,
+        "CLmax_LD": 1.9,
+        "CLmin": -1,
+        "CL_ground_TO": 0.5,
+        "CL_ground_LD": 0.4,
+        "nmax": 3.8,
+        "nmin": -1.5,
+        "T0_SL": 1325.8428091696308,
+        "P0_SL": 91151.6931304121,
+        "eta_p": 0.8,
+        "ct": 0.010591182,
+        "cp_SI": 8.333333333333333e-08,
+        "battery_mass": 0.0,
+        "specific_energy_Whkg": 0,
+        "DoD_usable": 0,
+        "mu_ground": 0.03,
+        "mu_brake": 0.35,
+        "reverse_thrust": 0,
+        "h_cr": 0,
+        "V_cr_ms": 55,
+        "h_ceilmax": 6000,
+        "n_pullup": 1.2,
+        "h_obs_ft": 35,
+        "gamma_app_deg": 3,
+        "phi_rep_deg": 30,
+        "V_min": 20,
+        "V_max": 85,
+        "segments": [],
+        "usable_battery_Wh": "",
+        "solar_power_W": "",
+        "solar_window_h": "",
+        "avionics_power_W": "",
+        "battery_discharge_eff": "",
+        "an_takeoff": true,
+        "an_landing": true,
+        "an_steady": true,
+        "an_unsteady": true,
+        "an_mission": false,
+        "W_payload": "",
+        "W_fuel_initial": "",
+        "W_TO_limit": ""
+      }
+    ]
+  },
+  "outputs": {
+    "cases": [
+      {
+        "ac_name": "Demo twin",
+        "engine_type": "propeller",
+        "summary_row": [
+          "Demo twin",
+          "propeller",
+          25.99986983128037,
+          23.59449741111053,
+          24.77422228166606,
+          25.953947152221588,
+          28.313396893332637,
+          81.1915190399521,
+          88.85502540295975,
+          25.99986983128037,
+          26.843024116271422,
+          7.1187374436112965,
+          27.37331630812524,
+          0.0,
+          10663.718267414348,
+          11663.545940054013,
+          0,
+          55.0,
+          27.106753762998558,
+          3438.0507692158826,
+          17.36389277381759,
+          20.789701464320387,
+          5.898206740677945,
+          534.2755877792982,
+          1.1547005383792515,
+          50.683076847458544,
+          1542.320772129117,
+          5.384656169248052,
+          2.1127505277640295,
+          1.302383594679611,
+          26.859140533680513,
+          23.76000893364045,
+          203.55756618468456,
+          93.34696490405682
+        ],
+        "extras": {
+          "a_avg_takeoff_m_s2": 4.148261916671663,
+          "thrust_at_takeoff_N": 4013.817476783023,
+          "W_LD_N": 7563.867655859167,
+          "CL_star": 0.7583101560591347,
+          "V_opt_ms": 35.32740646848186,
+          "CL_cruise": 0.31285637148460577,
+          "CD_cruise": 0.016368346087576147,
+          "T_available_cruise_N": 1325.8560849047813,
+          "decel_landing_m_s2": 3.0238692018905664,
+          "mission_duration_min": 0.0,
+          "mission_distance_km": 0.0
+        },
+        "segments": [],
+        "report_lines": [
+          "AIRCRAFT: Demo twin  (engine type: propeller)",
+          "----------------------------------------------------------------------",
+          "Takeoff : Vs=23.6 m/s | VR=24.8 | VLOF=26.0 | V2=28.3 m/s | Ground roll=81.2 m | Obstacle(35ft) dist=88.9 m",
+          "Climb   : Vx=26.0 m/s | Vy=26.8 m/s | ROCmax=7.12 m/s | Gradient=27.4% | Time to cruise alt=0.0 min | Service ceiling=10664 m | Absolute ceiling=11664 m",
+          "Cruise  : Alt=0 m | V=55.0 m/s | LDmax=27.11 | Range=3438 km | Endurance=17.36 hr | SAR=20.790 km per kg fuel",
+          "Turn    : rate=5.90 deg/s | radius=534 m | n=1.15 (bank 30 deg) | Corner speed=50.7 m/s",
+          "Pull-up : radius=1542 m at n=1.2 | Ps(cruise)=5.38 m/s",
+          "Landing : Vref=26.9 m/s | VTD=23.8 m/s | Airborne dist=203.6 m | Ground roll=93.3 m | Glide angle(unpwr)=2.1 deg",
+          ""
+        ],
+        "plot_files": [
+          "@project/results/aircraft_performance/performance_01_drag_polar.png",
+          "@project/results/aircraft_performance/performance_02_drag_vs_V.png",
+          "@project/results/aircraft_performance/performance_03_thrust_vs_V.png",
+          "@project/results/aircraft_performance/performance_04_power_vs_V.png",
+          "@project/results/aircraft_performance/performance_05_ROC_vs_V_alt.png",
+          "@project/results/aircraft_performance/performance_08_turn_performance.png",
+          "@project/results/aircraft_performance/performance_09_hodograph_Ps.png",
+          "@project/results/aircraft_performance/performance_10_SAR_vs_V.png",
+          "@project/results/aircraft_performance/performance_06_Vn_diagram.png",
+          "@project/results/aircraft_performance/performance_11_TO_LD_vs_W_alt.png"
+        ],
+        "V_cr_ms": 55.0,
+        "LDmax": 27.106753762998558,
+        "service_ceiling_m": 10663.718267414348,
+        "range_km": 3438.0507692158826,
+        "endurance_hr": 17.36389277381759,
+        "ROCmax_ms": 7.1187374436112965,
+        "Vs_clean_ms": 25.99986983128037,
+        "Vs_TO_ms": 23.59449741111053,
+        "takeoff_ground_roll_m": 81.1915190399521,
+        "landing_ground_roll_m": 93.34696490405682,
+        "VR_ms": 24.77422228166606,
+        "VLOF_ms": 25.953947152221588,
+        "V2_ms": 28.313396893332637,
+        "V_max_level_ms": 81.42705155633854,
+        "specific_energy_cruise_m": 154.23207721291166,
+        "V_min_level_ms": 25.99986983128037,
+        "absolute_ceiling_m": 11663.545940054013,
+        "speed_sweep_lower_ms": 20.799895865024297,
+        "speed_sweep_upper_ms": 97.71246186760625,
+        "ceiling_scan_upper_m": 13996.255128064815,
+        "obstacle_height_ft": 35.0,
+        "endurance_breguet_LD_at_Vcr_hr": 12.2436185194585,
+        "turn_rate_deg_s": 5.898206740677945,
+        "turn_radius_m": 534.2755877792982,
+        "turn_load_factor": 1.1547005383792515
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "@project/results/aircraft_performance/performance_01_drag_polar.png",
+      "caption": "performance_01_drag_polar.png"
+    },
+    {
+      "path": "@project/results/aircraft_performance/performance_02_drag_vs_V.png",
+      "caption": "performance_02_drag_vs_V.png"
+    },
+    {
+      "path": "@project/results/aircraft_performance/performance_03_thrust_vs_V.png",
+      "caption": "performance_03_thrust_vs_V.png"
+    },
+    {
+      "path": "@project/results/aircraft_performance/performance_04_power_vs_V.png",
+      "caption": "performance_04_power_vs_V.png"
+    },
+    {
+      "path": "@project/results/aircraft_performance/performance_05_ROC_vs_V_alt.png",
+      "caption": "performance_05_ROC_vs_V_alt.png"
+    },
+    {
+      "path": "@project/results/aircraft_performance/performance_08_turn_performance.png",
+      "caption": "performance_08_turn_performance.png"
+    },
+    {
+      "path": "@project/results/aircraft_performance/performance_09_hodograph_Ps.png",
+      "caption": "performance_09_hodograph_Ps.png"
+    },
+    {
+      "path": "@project/results/aircraft_performance/performance_10_SAR_vs_V.png",
+      "caption": "performance_10_SAR_vs_V.png"
+    },
+    {
+      "path": "@project/results/aircraft_performance/performance_06_Vn_diagram.png",
+      "caption": "performance_06_Vn_diagram.png"
+    },
+    {
+      "path": "@project/results/aircraft_performance/performance_11_TO_LD_vs_W_alt.png",
+      "caption": "performance_11_TO_LD_vs_W_alt.png"
+    },
+    {
+      "path": "@project/results/aircraft_performance/performance_summary.csv",
+      "caption": "Summary table, one row per aircraft (34 quantities)"
+    },
+    {
+      "path": "@project/results/aircraft_performance/performance_report.txt",
+      "caption": "Complete performance text report"
+    }
+  ],
+  "warnings": [
+    "Source thrust/power lapse and drag-polar models are simple point-performance models; predicted limits are not operating or certified limits.",
+    "The takeoff reference stall speed proxy uses the Performance one-g stall model at ISA sea-level density and the takeoff CLmax. It is not a certified calibrated VSR.",
+    "Demo twin: analyses not selected: Mission segments. Their inputs were not required and their results are null (not zero).",
+    "Saved manual speed and ceiling bounds and stall fraction are retained but do not drive the automatic sweeps. Saved grid point counts still apply."
+  ],
+  "errors": [],
+  "status": "completed",
+  "timing": {},
+  "provenance": {}
+}

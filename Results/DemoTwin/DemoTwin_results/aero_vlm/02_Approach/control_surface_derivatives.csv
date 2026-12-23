@@ -1,0 +1,25 @@
+control_surface,component,coefficient,per_rad,per_deg
+aileron,Main wing,CL,0.0,0.0
+aileron,Main wing,CD,0.0,0.0
+aileron,Main wing,CY,-0.05145455638977353,-0.0008980514241546349
+aileron,Main wing,Cl,-0.3223411052850065,-0.005625913601741058
+aileron,Main wing,Cm,0.0,0.0
+aileron,Main wing,Cn,0.02111331058185816,0.0003684967856495846
+flap,Main wing,CL,1.5036814820085052,0.02624419276231629
+flap,Main wing,CD,-0.037244870734038364,-0.0006500456237886467
+flap,Main wing,CY,0.0,0.0
+flap,Main wing,Cl,0.0,0.0
+flap,Main wing,Cm,0.26217594582134623,0.004575833474112761
+flap,Main wing,Cn,0.0,0.0
+elevator,H-tail,CL,0.35378371648222395,0.006174690692556939
+elevator,H-tail,CD,-0.010095237306893283,-0.00017619512977545305
+elevator,H-tail,CY,0.0,0.0
+elevator,H-tail,Cl,0.0,0.0
+elevator,H-tail,Cm,-0.5278761814899966,-0.009213177409855586
+elevator,H-tail,Cn,0.0,0.0
+rudder,V-tail,CL,0.0,0.0
+rudder,V-tail,CD,0.0,0.0
+rudder,V-tail,CY,-0.16939397055257951,-0.0029564825191688306
+rudder,V-tail,Cl,-0.01341209548279881,-0.00023408522576669774
+rudder,V-tail,Cm,0.0,0.0
+rudder,V-tail,Cn,0.03373125540406094,0.0005887214676319936

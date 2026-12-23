@@ -1,0 +1,629 @@
+{
+  "meta": {},
+  "inputs": {
+    "settings": {
+      "aircraft_file": "@project/aircraft.json",
+      "export_stl_each_component": false,
+      "make_preview": true,
+      "initial_density_kg_m3": ""
+    },
+    "control_surfaces": [
+      {
+        "name": "aileron",
+        "component": "Main wing",
+        "symmetric": false,
+        "leading_edge": false,
+        "flaperon": false,
+        "eta_in": 0.6,
+        "eta_out": 0.95,
+        "chord_fraction": 0.25,
+        "role": "aileron"
+      },
+      {
+        "name": "flap",
+        "component": "Main wing",
+        "symmetric": true,
+        "leading_edge": false,
+        "flaperon": false,
+        "eta_in": 0.2,
+        "eta_out": 0.55,
+        "chord_fraction": 0.30000000000000004,
+        "role": "flap"
+      },
+      {
+        "name": "elevator",
+        "component": "H-tail",
+        "symmetric": true,
+        "leading_edge": false,
+        "flaperon": false,
+        "eta_in": 0.05,
+        "eta_out": 1.0,
+        "chord_fraction": 0.30000000000000004,
+        "role": "elevator"
+      },
+      {
+        "name": "rudder",
+        "component": "V-tail",
+        "symmetric": true,
+        "leading_edge": false,
+        "flaperon": false,
+        "eta_in": 0.05,
+        "eta_out": 1.0,
+        "chord_fraction": 0.30000000000000004,
+        "role": "rudder"
+      }
+    ]
+  },
+  "outputs": {
+    "initial_mass_estimate": {},
+    "fuselage_outline_x": [
+      0.0,
+      0.5,
+      1.5,
+      3.0,
+      4.5,
+      6.2,
+      6.9,
+      6.9,
+      6.2,
+      4.5,
+      3.0,
+      1.5,
+      0.5,
+      0.0
+    ],
+    "fuselage_outline_z": [
+      0.04,
+      0.3,
+      0.48,
+      0.5,
+      0.44,
+      0.33999999999999997,
+      0.29,
+      0.21,
+      0.01999999999999999,
+      -0.39999999999999997,
+      -0.5,
+      -0.48,
+      -0.3,
+      -0.04
+    ],
+    "aircraft_name": "Demo twin",
+    "n_components": 4,
+    "total_wetted_area_m2": 52.435,
+    "overall_length_m": 6.9,
+    "overall_span_m": 11.03662213436244,
+    "overall_height_m": 1.9500000000000002,
+    "wing_span_m": 11.03662213436242,
+    "wing_area_m2": 15.225878517087308,
+    "wing_aspect_ratio": 8.000000000000002,
+    "wing_mac_m": 1.48881560675622,
+    "geometric_volume_total_m3": 5.258044724586451,
+    "geometric_cg_x_m": 3.0895640573395697,
+    "geometric_cg_y_m": -1.4138268972311447e-06,
+    "geometric_cg_z_m": 0.0047529457680943145,
+    "geometric_inertia_unit_density": {
+      "Ixx_m5": 11.159658205466252,
+      "Iyy_m5": 7.62478642757422,
+      "Izz_m5": 18.32795127190663,
+      "Ixy_m5": -5.767068025654273e-05,
+      "Ixz_m5": -0.27273426185978833,
+      "Iyz_m5": 5.071065866593656e-06
+    },
+    "component_mass_properties": [
+      {
+        "name": "Fuselage",
+        "volume_m3": 3.2420347243034238,
+        "centroid_m": [
+          2.9646816700228995,
+          -2.2929936604451567e-06,
+          0.01775519340385704
+        ],
+        "inertia_unit_density": {
+          "Ixx_m5": 0.33298390558712926,
+          "Iyy_m5": 6.429893066417737,
+          "Izz_m5": 6.429449023641666,
+          "Ixy_m5": -5.674230895829819e-05,
+          "Ixz_m5": -0.11538505652192199,
+          "Iyz_m5": 4.974407612546261e-06
+        }
+      },
+      {
+        "name": "Main wing",
+        "volume_m3": 1.8737140246029274,
+        "centroid_m": [
+          3.126239315575572,
+          6.5177786527294384e-15,
+          -0.05274464464054848
+        ],
+        "inertia_unit_density": {
+          "Ixx_m5": 10.738774678341173,
+          "Iyy_m5": 0.28926836325632976,
+          "Izz_m5": 11.009643065136437,
+          "Ixy_m5": 6.204628445839787e-15,
+          "Ixz_m5": -0.009145506065090236,
+          "Iyz_m5": -1.584361631941126e-15
+        }
+      },
+      {
+        "name": "H-tail",
+        "volume_m3": 0.08614772095925455,
+        "centroid_m": [
+          5.4547927828237635,
+          -1.0511312944519814e-14,
+          0.2500000000000009
+        ],
+        "inertia_unit_density": {
+          "Ixx_m5": 0.03556656697745827,
+          "Iyy_m5": 0.0026747668637909783,
+          "Izz_m5": 0.03817774136093366,
+          "Ixy_m5": -9.981630671902856e-16,
+          "Ixz_m5": 0.0,
+          "Iyz_m5": -4.5102810375397773e-17
+        }
+      },
+      {
+        "name": "V-tail",
+        "volume_m3": 0.05614825472084564,
+        "centroid_m": [
+          5.447518491225846,
+          -1.3649674099621408e-17,
+          0.7964574898785431
+        ],
+        "inertia_unit_density": {
+          "Ixx_m5": 0.0052155562120127785,
+          "Iyy_m5": 0.008632705473872404,
+          "Izz_m5": 0.003481414540515315,
+          "Ixy_m5": -4.9846756758992715e-18,
+          "Ixz_m5": -0.002630078424143173,
+          "Iyz_m5": -7.825161415947161e-19
+        }
+      }
+    ],
+    "components": [
+      {
+        "name": "Fuselage",
+        "type": "Fuselage",
+        "x_m": 0.0,
+        "y_m": 0.0,
+        "z_m": 0.0,
+        "mirrored": false,
+        "visible": true,
+        "wetted_area_m2": 16.0,
+        "volume_m3": 3.242,
+        "bbox_m": "6.9, 0.997, 1",
+        "properties": {
+          "Length (m)": "6.9",
+          "Max cross-section area (m2)": "0.8332",
+          "Fineness ratio L/D_eq": "6.699",
+          "Wetted area (m2)": "16",
+          "Volume (m3)": "3.242",
+          "Bounding box dx, dy, dz (m)": "6.9, 0.997, 1"
+        }
+      },
+      {
+        "name": "Main wing",
+        "type": "Wing",
+        "x_m": 2.2,
+        "y_m": 0.0,
+        "z_m": -0.15,
+        "mirrored": true,
+        "visible": true,
+        "wetted_area_m2": 31.22,
+        "volume_m3": 1.874,
+        "bbox_m": "2.024, 11.04, 0.3848",
+        "properties": {
+          "Span (m)": "11.04",
+          "Planform area (m2)": "15.23",
+          "Aspect ratio": "8",
+          "Taper ratio": "0.3235",
+          "MAC (m)": "1.489",
+          "MAC y (m)": "2.312",
+          "MAC leading edge x (m)": "2.522",
+          "MAC quarter-chord x (m)": "2.894",
+          "LE sweep (deg)": "10.17",
+          "Quarter-chord sweep (deg)": "6.697",
+          "Wetted area (m2)": "31.22",
+          "Volume (m3)": "1.874",
+          "Bounding box dx, dy, dz (m)": "2.024, 11.04, 0.3848"
+        }
+      },
+      {
+        "name": "H-tail",
+        "type": "Wing",
+        "x_m": 5.0,
+        "y_m": 0.0,
+        "z_m": 0.25,
+        "mirrored": true,
+        "visible": true,
+        "wetted_area_m2": 3.356,
+        "volume_m3": 0.08615,
+        "bbox_m": "0.8858, 2.6, 0.09648",
+        "properties": {
+          "Span (m)": "2.6",
+          "Planform area (m2)": "1.625",
+          "Aspect ratio": "4.16",
+          "Taper ratio": "0.5625",
+          "MAC (m)": "0.6413",
+          "MAC y (m)": "0.5893",
+          "MAC leading edge x (m)": "5.198",
+          "MAC quarter-chord x (m)": "5.358",
+          "LE sweep (deg)": "18.53",
+          "Quarter-chord sweep (deg)": "15",
+          "Wetted area (m2)": "3.356",
+          "Volume (m3)": "0.08615",
+          "Bounding box dx, dy, dz (m)": "0.8858, 2.6, 0.09648"
+        }
+      },
+      {
+        "name": "V-tail",
+        "type": "Wing",
+        "x_m": 4.8,
+        "y_m": 0.0,
+        "z_m": 0.35,
+        "mirrored": false,
+        "visible": true,
+        "wetted_area_m2": 1.859,
+        "volume_m3": 0.05615,
+        "bbox_m": "1.298, 0.1206, 1.1",
+        "properties": {
+          "Span (m)": "1.1",
+          "Planform area (m2)": "0.8525",
+          "Aspect ratio": "1.419",
+          "Taper ratio": "0.55",
+          "MAC (m)": "0.7968",
+          "MAC y (m)": "0.4968",
+          "MAC leading edge x (m)": "5.138",
+          "MAC quarter-chord x (m)": "5.337",
+          "LE sweep (deg)": "34.2",
+          "Quarter-chord sweep (deg)": "30",
+          "Wetted area (m2)": "1.859",
+          "Volume (m3)": "0.05615",
+          "Bounding box dx, dy, dz (m)": "1.298, 0.1206, 1.1"
+        }
+      }
+    ],
+    "geometry": {
+      "name": "Demo twin",
+      "n_af": 60,
+      "n_phi": 48,
+      "view_n_af": 14,
+      "view_n_phi": 12,
+      "stl_scale": 1000.0,
+      "components": [
+        {
+          "name": "Fuselage",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "rx": 0.0,
+          "ry": 0.0,
+          "rz": 0.0,
+          "symmetric": false,
+          "visible": true,
+          "stations": [
+            {
+              "x": 0.0,
+              "kind": "circle",
+              "yc": 0.0,
+              "zc": 0.0,
+              "r": 0.04,
+              "ys": [],
+              "zs": []
+            },
+            {
+              "x": 0.5,
+              "kind": "circle",
+              "yc": 0.0,
+              "zc": 0.0,
+              "r": 0.3,
+              "ys": [],
+              "zs": []
+            },
+            {
+              "x": 1.5,
+              "kind": "circle",
+              "yc": 0.0,
+              "zc": 0.0,
+              "r": 0.48,
+              "ys": [],
+              "zs": []
+            },
+            {
+              "x": 3.0,
+              "kind": "points",
+              "yc": 0.0,
+              "zc": 0.0,
+              "r": 0.5,
+              "ys": [
+                0,
+                0.45,
+                0.5,
+                0.42,
+                0,
+                -0.42,
+                -0.5,
+                -0.45
+              ],
+              "zs": [
+                0.5,
+                0.4,
+                0,
+                -0.4,
+                -0.5,
+                -0.4,
+                0,
+                0.4
+              ]
+            },
+            {
+              "x": 4.5,
+              "kind": "circle",
+              "yc": 0.0,
+              "zc": 0.02,
+              "r": 0.42,
+              "ys": [],
+              "zs": []
+            },
+            {
+              "x": 6.2,
+              "kind": "circle",
+              "yc": 0.0,
+              "zc": 0.18,
+              "r": 0.16,
+              "ys": [],
+              "zs": []
+            },
+            {
+              "x": 6.9,
+              "kind": "circle",
+              "yc": 0.0,
+              "zc": 0.25,
+              "r": 0.04,
+              "ys": [],
+              "zs": []
+            }
+          ],
+          "type": "Fuselage"
+        },
+        {
+          "name": "Main wing",
+          "x": 2.2,
+          "y": 0.0,
+          "z": -0.15,
+          "rx": 0.0,
+          "ry": 0.0,
+          "rz": 0.0,
+          "symmetric": true,
+          "visible": true,
+          "twist_ref": 25.0,
+          "sections": [
+            {
+              "station_y_m": 0.0,
+              "chord": 2.0242956373020964,
+              "sweep": 0.0,
+              "sweep_loc": 25.0,
+              "dihedral": 0.0,
+              "twist": 0.0,
+              "airfoil": "naca2412"
+            },
+            {
+              "station_y_m": 3.681116937386837,
+              "chord": 1.1907621395894685,
+              "sweep": 4,
+              "sweep_loc": 25.0,
+              "dihedral": 2,
+              "twist": -1,
+              "airfoil": "naca2412"
+            },
+            {
+              "station_y_m": 5.51831106718121,
+              "chord": 0.6549191767742079,
+              "sweep": 12,
+              "sweep_loc": 25.0,
+              "dihedral": 4,
+              "twist": -2,
+              "airfoil": "naca0012"
+            }
+          ],
+          "type": "Wing"
+        },
+        {
+          "name": "H-tail",
+          "x": 5.0,
+          "y": 0.0,
+          "z": 0.25,
+          "rx": 0.0,
+          "ry": 0.0,
+          "rz": 0.0,
+          "symmetric": true,
+          "visible": true,
+          "twist_ref": 25.0,
+          "sections": [
+            {
+              "station_y_m": 0.0,
+              "chord": 0.8,
+              "sweep": 0.0,
+              "sweep_loc": 25.0,
+              "dihedral": 0.0,
+              "twist": 0.0,
+              "airfoil": "naca0012"
+            },
+            {
+              "station_y_m": 1.3,
+              "chord": 0.45,
+              "sweep": 15,
+              "sweep_loc": 25.0,
+              "dihedral": 0.0,
+              "twist": 0.0,
+              "airfoil": "naca0012"
+            }
+          ],
+          "type": "Wing"
+        },
+        {
+          "name": "V-tail",
+          "x": 4.8,
+          "y": 0.0,
+          "z": 0.35,
+          "rx": 90,
+          "ry": 0.0,
+          "rz": 0.0,
+          "symmetric": false,
+          "visible": true,
+          "twist_ref": 25.0,
+          "sections": [
+            {
+              "station_y_m": 0.0,
+              "chord": 1.0,
+              "sweep": 0.0,
+              "sweep_loc": 25.0,
+              "dihedral": 0.0,
+              "twist": 0.0,
+              "airfoil": "naca0012"
+            },
+            {
+              "station_y_m": 1.1,
+              "chord": 0.55,
+              "sweep": 30,
+              "sweep_loc": 25.0,
+              "dihedral": 0.0,
+              "twist": 0.0,
+              "airfoil": "naca0012"
+            }
+          ],
+          "type": "Wing"
+        }
+      ],
+      "reference": {
+        "reference_area_m2": 15.225878517087308,
+        "reference_span_m": 11.03662213436242,
+        "reference_mac_m": 1.48881560675622,
+        "source": "Aircraft Studio CAD model: projected span, planform area and mean aerodynamic chord of the largest horizontal wing (exact panel integration), metres"
+      }
+    },
+    "report_text": "AIRCRAFT REPORT: Demo twin\nComponents: 4   (x aft, y right, z up; metres, degrees)\n\n== Fuselage: Fuselage ==\n  origin (0, 0, 0) m   rotation (0, 0, 0) deg   mirrored: False\n  Length (m): 6.9\n  Max cross-section area (m2): 0.8332\n  Fineness ratio L/D_eq: 6.699\n  Wetted area (m2): 16\n  Volume (m3): 3.242\n  Bounding box dx, dy, dz (m): 6.9, 0.997, 1\n  x  kind  yc  zc  r  (points: y | z)\n  0  circle  0  0  0.04\n  0.5  circle  0  0  0.3\n  1.5  circle  0  0  0.48\n  3  points  0  0  0.5  [0, 0.45, 0.5, 0.42, 0, -0.42, -0.5, -0.45] | [0.5, 0.4, 0, -0.4, -0.5, -0.4, 0, 0.4]\n  4.5  circle  0  0.02  0.42\n  6.2  circle  0  0.18  0.16\n  6.9  circle  0  0.25  0.04\n\n== Wing: Main wing ==\n  origin (2.2, 0, -0.15) m   rotation (0, 0, 0) deg   mirrored: True\n  Span (m): 11.04\n  Planform area (m2): 15.23\n  Aspect ratio: 8\n  Taper ratio: 0.3235\n  MAC (m): 1.489\n  MAC y (m): 2.312\n  MAC leading edge x (m): 2.522\n  MAC quarter-chord x (m): 2.894\n  LE sweep (deg): 10.17\n  Quarter-chord sweep (deg): 6.697\n  Wetted area (m2): 31.22\n  Volume (m3): 1.874\n  Bounding box dx, dy, dz (m): 2.024, 11.04, 0.3848\n  #  station_y_m  chord  sweep  sweep@%c  dihedral  twist  airfoil\n  0  0  2.0243  0  25  0  0  naca2412\n  1  3.68112  1.19076  4  25  2  -1  naca2412\n  2  5.51831  0.654919  12  25  4  -2  naca0012\n\n== Wing: H-tail ==\n  origin (5, 0, 0.25) m   rotation (0, 0, 0) deg   mirrored: True\n  Span (m): 2.6\n  Planform area (m2): 1.625\n  Aspect ratio: 4.16\n  Taper ratio: 0.5625\n  MAC (m): 0.6413\n  MAC y (m): 0.5893\n  MAC leading edge x (m): 5.198\n  MAC quarter-chord x (m): 5.358\n  LE sweep (deg): 18.53\n  Quarter-chord sweep (deg): 15\n  Wetted area (m2): 3.356\n  Volume (m3): 0.08615\n  Bounding box dx, dy, dz (m): 0.8858, 2.6, 0.09648\n  #  station_y_m  chord  sweep  sweep@%c  dihedral  twist  airfoil\n  0  0  0.8  0  25  0  0  naca0012\n  1  1.3  0.45  15  25  0  0  naca0012\n\n== Wing: V-tail ==\n  origin (4.8, 0, 0.35) m   rotation (90, 0, 0) deg   mirrored: False\n  Span (m): 1.1\n  Planform area (m2): 0.8525\n  Aspect ratio: 1.419\n  Taper ratio: 0.55\n  MAC (m): 0.7968\n  MAC y (m): 0.4968\n  MAC leading edge x (m): 5.138\n  MAC quarter-chord x (m): 5.337\n  LE sweep (deg): 34.2\n  Quarter-chord sweep (deg): 30\n  Wetted area (m2): 1.859\n  Volume (m3): 0.05615\n  Bounding box dx, dy, dz (m): 1.298, 0.1206, 1.1\n  #  station_y_m  chord  sweep  sweep@%c  dihedral  twist  airfoil\n  0  0  1  0  25  0  0  naca0012\n  1  1.1  0.55  30  25  0  0  naca0012\n\nTotal wetted area (sum of components, overlaps not removed): 52.44 m2",
+    "wing_root_chord_m": 2.0242956373020964,
+    "wing_tip_chord_m": 0.6549191767742079,
+    "wing_taper_ratio": 0.323529411764706,
+    "wing_sweep_qc_deg": 6.696557551331051,
+    "wing_sweep_le_deg": 10.173443398191896,
+    "wing_airfoil_root": "naca2412",
+    "wing_airfoil_tip": "naca0012",
+    "htail_area_m2": 1.625,
+    "htail_span_m": 2.6,
+    "htail_mac_m": 0.6413333333333335,
+    "htail_root_chord_m": 0.8,
+    "htail_tip_chord_m": 0.45,
+    "htail_taper_ratio": 0.5625,
+    "htail_sweep_qc_deg": 15.000000000000002,
+    "htail_sweep_le_deg": 18.534081757245026,
+    "htail_aspect_ratio": 4.16,
+    "htail_airfoil_root": "naca0012",
+    "htail_airfoil_tip": "naca0012",
+    "vtail_area_m2": 0.8525000000000001,
+    "vtail_span_m": 1.1,
+    "vtail_mac_m": 0.7967741935483871,
+    "vtail_root_chord_m": 1.0,
+    "vtail_tip_chord_m": 0.55,
+    "vtail_taper_ratio": 0.55,
+    "vtail_sweep_qc_deg": 29.999999999999993,
+    "vtail_sweep_le_deg": 34.2009288156889,
+    "vtail_aspect_ratio": 1.4193548387096775,
+    "vtail_airfoil_root": "naca0012",
+    "vtail_airfoil_tip": "naca0012",
+    "control_surfaces": [
+      {
+        "name": "aileron",
+        "component": "Main wing",
+        "eta_in": 0.6,
+        "eta_out": 0.95,
+        "chord_fraction": 0.25,
+        "leading_edge": false,
+        "flaperon": false,
+        "symmetric": false,
+        "role": "aileron"
+      },
+      {
+        "name": "flap",
+        "component": "Main wing",
+        "eta_in": 0.2,
+        "eta_out": 0.55,
+        "chord_fraction": 0.30000000000000004,
+        "leading_edge": false,
+        "flaperon": false,
+        "symmetric": true,
+        "role": "flap"
+      },
+      {
+        "name": "elevator",
+        "component": "H-tail",
+        "eta_in": 0.05,
+        "eta_out": 1.0,
+        "chord_fraction": 0.30000000000000004,
+        "leading_edge": false,
+        "flaperon": false,
+        "symmetric": true,
+        "role": "elevator"
+      },
+      {
+        "name": "rudder",
+        "component": "V-tail",
+        "eta_in": 0.05,
+        "eta_out": 1.0,
+        "chord_fraction": 0.30000000000000004,
+        "leading_edge": false,
+        "flaperon": false,
+        "symmetric": true,
+        "role": "rudder"
+      }
+    ],
+    "flap_area_m2": 1.8028373657991323,
+    "elevator_area_m2": 0.4566412500000002,
+    "elevator_mean_chord_m": 0.18936004056795136,
+    "mass_inertia": {
+      "m_kg": 900.0,
+      "Ix_kgm2": 1910.1572753756996,
+      "Iy_kgm2": 1305.1063930150428,
+      "Iz_kgm2": 3137.1273940644014
+    },
+    "effective_density_kg_m3": 171.16628844780044,
+    "x_cg_m": 3.0895640573395697,
+    "z_cg_m": 0.0047529457680943145,
+    "overrides": {
+      "override_cg": false,
+      "x_cg_m": "",
+      "z_cg_m": "",
+      "override_inertia": false,
+      "Ix_kgm2": "",
+      "Iy_kgm2": "",
+      "Iz_kgm2": ""
+    }
+  },
+  "files": [
+    {
+      "path": "@project/results/cad_modeler/aircraft_geometry.json",
+      "caption": "Aircraft geometry JSON (Aircraft Studio and Aero 3D format)"
+    },
+    {
+      "path": "@project/results/cad_modeler/Demo_twin.stl",
+      "caption": "STL of visible components (scaled by stl_scale = 1000)"
+    },
+    {
+      "path": "@project/results/cad_modeler/aircraft_report.txt",
+      "caption": "Aircraft report (text)"
+    },
+    {
+      "path": "@project/results/cad_modeler/aircraft_preview.png",
+      "caption": "Preview: 3D view and top, side and front projections"
+    }
+  ],
+  "warnings": [
+    "Total wetted area adds the components and does not remove overlaps.",
+    "Geometry integration only. No scientific validation is claimed."
+  ],
+  "errors": [],
+  "status": "completed",
+  "timing": {},
+  "provenance": {}
+}

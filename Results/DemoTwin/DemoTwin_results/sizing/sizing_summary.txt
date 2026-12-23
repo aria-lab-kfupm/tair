@@ -1,0 +1,16 @@
+==========================================================
+AIRCRAFT CONCEPTUAL SIZING & MATCHING CHART SUMMARY | Sizing
+==========================================================
+Engine Type           : PISTON (Power-Rated)
+MTOW Mode             : User-Provided MTOW
+Design Wing Loading   : 579.67 N/m2 (Max Feasible: 579.67 N/m2)
+Design P_SL / W0      : 10.3277 W/N
+MTOW                  : 900.00 kg (8826.0 N)
+Empty Mass            : 610.3629039761886 kg
+Fuel Mass             : 109.36944173706442 kg
+Wing Area (S)         : 15.23 m2
+Wing Span (b)         : 11.04 m (MAC: 1.38 m)
+Required Thrust (SL)  : 1.33 kN (1325.8 N)
+Required Power (SL)   : 91.15 kW (122.2 hp)
+Max L/D | Cruise L/D  : 13.56 | 11.75
+==========================================================

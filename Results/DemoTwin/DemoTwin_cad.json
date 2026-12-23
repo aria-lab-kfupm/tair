@@ -1,0 +1,213 @@
+{
+  "name": "Demo twin",
+  "n_af": 60,
+  "n_phi": 48,
+  "view_n_af": 14,
+  "view_n_phi": 12,
+  "stl_scale": 1000.0,
+  "components": [
+    {
+      "name": "Fuselage",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rx": 0.0,
+      "ry": 0.0,
+      "rz": 0.0,
+      "symmetric": false,
+      "visible": true,
+      "stations": [
+        {
+          "x": 0.0,
+          "kind": "circle",
+          "yc": 0.0,
+          "zc": 0.0,
+          "r": 0.04,
+          "ys": [],
+          "zs": []
+        },
+        {
+          "x": 0.5,
+          "kind": "circle",
+          "yc": 0.0,
+          "zc": 0.0,
+          "r": 0.3,
+          "ys": [],
+          "zs": []
+        },
+        {
+          "x": 1.5,
+          "kind": "circle",
+          "yc": 0.0,
+          "zc": 0.0,
+          "r": 0.48,
+          "ys": [],
+          "zs": []
+        },
+        {
+          "x": 3.0,
+          "kind": "points",
+          "yc": 0.0,
+          "zc": 0.0,
+          "r": 0.5,
+          "ys": [
+            0,
+            0.45,
+            0.5,
+            0.42,
+            0,
+            -0.42,
+            -0.5,
+            -0.45
+          ],
+          "zs": [
+            0.5,
+            0.4,
+            0,
+            -0.4,
+            -0.5,
+            -0.4,
+            0,
+            0.4
+          ]
+        },
+        {
+          "x": 4.5,
+          "kind": "circle",
+          "yc": 0.0,
+          "zc": 0.02,
+          "r": 0.42,
+          "ys": [],
+          "zs": []
+        },
+        {
+          "x": 6.2,
+          "kind": "circle",
+          "yc": 0.0,
+          "zc": 0.18,
+          "r": 0.16,
+          "ys": [],
+          "zs": []
+        },
+        {
+          "x": 6.9,
+          "kind": "circle",
+          "yc": 0.0,
+          "zc": 0.25,
+          "r": 0.04,
+          "ys": [],
+          "zs": []
+        }
+      ],
+      "type": "Fuselage"
+    },
+    {
+      "name": "Main wing",
+      "x": 2.2,
+      "y": 0.0,
+      "z": -0.15,
+      "rx": 0.0,
+      "ry": 0.0,
+      "rz": 0.0,
+      "symmetric": true,
+      "visible": true,
+      "twist_ref": 25.0,
+      "sections": [
+        {
+          "station_y_m": 0.0,
+          "chord": 2.0242956373020964,
+          "sweep": 0.0,
+          "sweep_loc": 25.0,
+          "dihedral": 0.0,
+          "twist": 0.0,
+          "airfoil": "naca2412"
+        },
+        {
+          "station_y_m": 3.681116937386837,
+          "chord": 1.1907621395894685,
+          "sweep": 4,
+          "sweep_loc": 25.0,
+          "dihedral": 2,
+          "twist": -1,
+          "airfoil": "naca2412"
+        },
+        {
+          "station_y_m": 5.51831106718121,
+          "chord": 0.6549191767742079,
+          "sweep": 12,
+          "sweep_loc": 25.0,
+          "dihedral": 4,
+          "twist": -2,
+          "airfoil": "naca0012"
+        }
+      ],
+      "type": "Wing"
+    },
+    {
+      "name": "H-tail",
+      "x": 5.0,
+      "y": 0.0,
+      "z": 0.25,
+      "rx": 0.0,
+      "ry": 0.0,
+      "rz": 0.0,
+      "symmetric": true,
+      "visible": true,
+      "twist_ref": 25.0,
+      "sections": [
+        {
+          "station_y_m": 0.0,
+          "chord": 0.8,
+          "sweep": 0.0,
+          "sweep_loc": 25.0,
+          "dihedral": 0.0,
+          "twist": 0.0,
+          "airfoil": "naca0012"
+        },
+        {
+          "station_y_m": 1.3,
+          "chord": 0.45,
+          "sweep": 15,
+          "sweep_loc": 25.0,
+          "dihedral": 0.0,
+          "twist": 0.0,
+          "airfoil": "naca0012"
+        }
+      ],
+      "type": "Wing"
+    },
+    {
+      "name": "V-tail",
+      "x": 4.8,
+      "y": 0.0,
+      "z": 0.35,
+      "rx": 90,
+      "ry": 0.0,
+      "rz": 0.0,
+      "symmetric": false,
+      "visible": true,
+      "twist_ref": 25.0,
+      "sections": [
+        {
+          "station_y_m": 0.0,
+          "chord": 1.0,
+          "sweep": 0.0,
+          "sweep_loc": 25.0,
+          "dihedral": 0.0,
+          "twist": 0.0,
+          "airfoil": "naca0012"
+        },
+        {
+          "station_y_m": 1.1,
+          "chord": 0.55,
+          "sweep": 30,
+          "sweep_loc": 25.0,
+          "dihedral": 0.0,
+          "twist": 0.0,
+          "airfoil": "naca0012"
+        }
+      ],
+      "type": "Wing"
+    }
+  ]
+}
