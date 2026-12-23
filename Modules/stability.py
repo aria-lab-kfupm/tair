@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-only
 """Stability and Control, source expressions retained (supplied stability_main.py / stability_core.py)."""
 from __future__ import annotations
 from dataclasses import dataclass, field

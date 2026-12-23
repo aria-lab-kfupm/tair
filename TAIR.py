@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-only
 """TAIR aircraft design demo. Launch this file to open the six integrated modules."""
 from __future__ import annotations
 from dataclasses import asdict, dataclass, field, fields, is_dataclass, MISSING
@@ -509,6 +510,10 @@ Your feedback helps us continuously improve our software, and we will respond as
 [mostafa.elsalamony@kfupm.edu.sa]. 
 By submitting your feedback, you will also have the opportunity to join our contact list and stay informed about future software updates, new features, upcoming developments, and new products, and newsletter. 
 Your feedback shapes our future, and we look forward to hearing from you!
+
+Licence
+TAIR is free software under the GNU General Public License, version 3. It comes with no warranty. See the LICENSE file.
+TAIR is developed for civil, research and educational purposes.
 """
 
 QUICK = """
@@ -562,7 +567,7 @@ def agreement(parent=None,first=False):
  body.setPlainText(Feedback_TEXT)
  layout.addWidget(body)
  if first:
-    check=W.QCheckBox('I agree')
+    check=W.QCheckBox('I have read this')
     layout.addWidget(check)
  button=W.QPushButton('Continue' if first else 'Close')
  if first:

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use TAIR, please cite it as below."
+type: software
+title: "TAIR: Toolkit for Aircraft Integration & Rapid-prototyping"
+authors:
+  - family-names: "El-Salamony"
+    given-names: "Mostafa E."
+    orcid: "https://orcid.org/0000-0003-2360-052X"
+    affiliation: "King Fahd University of Petroleum & Minerals"
+  - family-names: "Abdallah"
+    given-names: "Ayman M."
+    orcid: "https://orcid.org/0000-0002-9365-7364"
+    affiliation: "King Fahd University of Petroleum & Minerals"
+license: GPL-3.0-only
+repository-code: "https://github.com/aria-lab-kfupm/tair"

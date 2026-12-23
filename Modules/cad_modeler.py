@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-only
 """Aircraft Studio (CAD modeller) module core: workbench wrapper around the supplied aircraft_studio.py data model.
 The supplied source was adapted for headless use and cumulative wing stations.
 The interactive editor is the PySide6 window cad_modeler_editor.py beside this file (the Tkinter program it replaces is not shipped)."""

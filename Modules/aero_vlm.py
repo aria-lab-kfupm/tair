@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-only
 """VLM AeroSandBox wrapper core: aircraft aero and stability derivatives via AeroSandbox."""
 from __future__ import annotations
 from dataclasses import dataclass, field

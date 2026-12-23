@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-only
 """WingBuilder rib module for the Aircraft Workbench.
 
 Wraps the supplied WingBuilder source (rib_core.py geometry library and the

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-only
 """Constraint sizing: wing-loading / thrust-loading (or power-loading) matching analysis.
 The supplied constraint-sizing equations (sections 1 to 3 below, copied unchanged from the user's sizing_core.py) are kept
 verbatim between the SOURCE BEGIN and SOURCE END markers. Everything after SOURCE END is the workbench wrapper:

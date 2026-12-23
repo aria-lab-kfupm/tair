@@ -1,9 +1,8 @@
 # TAIR · طائر
 
 **Toolkit for Aircraft Integration & Rapid-prototyping**
-*This code is developed for research, scientific and academic purposes*
-*Not for military usage*
-*for civil usage only*
+
+TAIR is developed for civil, research and educational purposes. This is a statement of intent, not a condition of the licence.
 
 TAIR is a Python desktop workbench for conceptual aircraft design. It connects constraint sizing, parametric geometry, aerodynamic analysis, performance, linear stability, and wing rib and spar layout in one saved project. The name *TAIR* means *flyer* in Arabic.
 
@@ -67,11 +66,25 @@ The evidence below distinguishes **engineering benchmarks** on selected Workbenc
 - **Limitations.** The models define geometry and nested layouts. Aerodynamic loads do not drive spar sizing in this release. Strength, stiffness, fatigue, joint fit, manufacturing tolerances, and manufacturing readiness require separate assessment.
 - **References.** Workbench report §6, TAIR paper §§3.6 and 4, Cedar Trainer regression case, and [Abbott, von Doenhoff, and Stivers (1945)][naca824] for NACA airfoil geometry.
 
-## Project evidence and citation
+## Project evidence
 
 - Mostafa Elsalamony and Ayman Abdallah, *TAIR — An Integrated Aircraft Design Workflow from Constraint Sizing to Wing Prototyping*, December 2026. Sections 3 and 4 document the module methods and the DemoTwin integration audit.
 - *Detailed Verification of Aircraft Workbench Engineering Models and Case Studies*, technical report, 1 December 2026. Earlier engineering benchmark evidence cited above.
 - The DemoTwin audit also exercised independent case selection, result invalidation, save/reopen under a different working root, and an injected CAD-input failure. The Cedar Trainer regression extended this coverage to a project built from blank.
+
+## Licence
+
+TAIR is free software under the [GNU General Public License, version 3](LICENSE) (GPL-3.0-only). You may use, study, change and share it. If you distribute TAIR or a changed version of it, you must do so under the same licence and provide the source code. TAIR comes with no warranty.
+
+The plain-flap profile-drag data in `Modules/aero_vlm.py` comes from [FAST-GA](https://github.com/supaero-aircraft-design/FAST-GA) (GPL-3.0), which digitized Roskam, *Airplane Design*, Part VI, figure 4.44.
+
+## How to cite
+
+Mostafa Elsalamony and Ayman Abdallah, *TAIR — An Integrated Aircraft Design Workflow from Constraint Sizing to Wing Prototyping*, December 2026. See [CITATION.cff](CITATION.cff).
+
+## Feedback and contributions
+
+We welcome bug reports, validation cases, ideas and improvements. Please open an issue in this repository, or write to mostafa.elsalamony@kfupm.edu.sa. For a bug, include your operating system, your Python version and the `.tair` project if you can share it. For a validation case, include the reference data and its source.
 
 [atmosphere]: https://ntrs.nasa.gov/citations/19770009539 "NOAA, NASA and U.S. Air Force, U.S. Standard Atmosphere, 1976"
 [marchman]: https://vtechworks.lib.vt.edu/items/a9bd021c-4dfa-45c7-b3cd-33722b87265d "J. F. Marchman III, Aerodynamics and Aircraft Performance, 3rd ed., Virginia Tech Publishing, 2021"
